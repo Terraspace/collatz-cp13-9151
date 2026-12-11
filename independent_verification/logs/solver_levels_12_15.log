@@ -1,0 +1,7 @@
+command: python solver.py 12 13 14 15   (cwd independent_review/solver)
+Fri Dec 11 16:54:20 GMTST 2026
+level 12: beta* in [0.85310,0.85317]  float margin of eigvec at lo 1.000000000000  Cmax/Cmin 146.9  13s
+level 13: beta* in [0.86299,0.86306]  float margin of eigvec at lo 1.000000000000  Cmax/Cmin 223.5  60s
+level 14: beta* in [0.87244,0.87251]  float margin of eigvec at lo 1.000000000000  Cmax/Cmin 339.2  236s
+level 15: beta* in [0.88123,0.88130]  float margin of eigvec at lo 1.000000000000  Cmax/Cmin 516.2  739s
+Fri Dec 11 17:11:48 GMTST 2026

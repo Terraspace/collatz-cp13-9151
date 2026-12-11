@@ -1,0 +1,196 @@
+{
+  "schema": "cp13-9151-milestone-v1",
+  "level": 20,
+  "grid": 10000,
+  "best_tick": 9151,
+  "top_tick": 10000,
+  "certificates": [
+    {
+      "id": "20261211T162031-f169bb1343",
+      "verification": {
+        "status": "PASS",
+        "kind": "lower",
+        "level": 20,
+        "lo_tick": 9151,
+        "hi_tick": 9151,
+        "rows": 1162261467,
+        "min_weight": 342581,
+        "max_weight": 1449447411,
+        "min_row_slack": 32,
+        "min_strict_lift_gap": null,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "7ca1cdf23dc475b917053d4de8d6e837d671f1750e85e461bcd4b6d1f7e8c5e2"
+      }
+    },
+    {
+      "id": "20261211T161147-14ce43bc36",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9152,
+        "hi_tick": 9152,
+        "rows": 1162261467,
+        "min_weight": 341974,
+        "max_weight": 1449505832,
+        "min_row_slack": 2,
+        "min_strict_lift_gap": 14,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "7ee0c129a436b237f5f7f7294cc1d3e3680ec74f56c2a0d8fc3fdd88a6a4ab8b"
+      }
+    },
+    {
+      "id": "20261211T155831-d57150dabb",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9153,
+        "hi_tick": 9154,
+        "rows": 1162261467,
+        "min_weight": 341278,
+        "max_weight": 1449622971,
+        "min_row_slack": 0,
+        "min_strict_lift_gap": 22,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "62c443f3a38d9a8fc3e334e9840626d7e0a337f7204f6e81f912cebfee0d6b36"
+      }
+    },
+    {
+      "id": "20261211T154550-c6cdec4c58",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9155,
+        "hi_tick": 9157,
+        "rows": 1162261467,
+        "min_weight": 340009,
+        "max_weight": 1449798571,
+        "min_row_slack": 0,
+        "min_strict_lift_gap": 43,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "8ebcdad34f38b15449ddc323db7d822ab4341c5fdb3855fdf954ff319fa3391c"
+      }
+    },
+    {
+      "id": "20261211T153137-03dd428bb8",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9158,
+        "hi_tick": 9164,
+        "rows": 1162261467,
+        "min_weight": 337852,
+        "max_weight": 1450208844,
+        "min_row_slack": 2,
+        "min_strict_lift_gap": 60,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "3204ded824d0db96be14666e7d0db7b350d1c86c16a995af2e14efa19406262a"
+      }
+    },
+    {
+      "id": "20261211T151911-80ab23d435",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9165,
+        "hi_tick": 9177,
+        "rows": 1162261467,
+        "min_weight": 333188,
+        "max_weight": 1450970712,
+        "min_row_slack": 2,
+        "min_strict_lift_gap": 121,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "ce3f0a96ab90b8a55d9c15ab69d761f101eaf2de4f4465b02372d7fae010041f"
+      }
+    },
+    {
+      "id": "20261211T150630-4862f882c0",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9178,
+        "hi_tick": 9204,
+        "rows": 1162261467,
+        "min_weight": 324384,
+        "max_weight": 1452554820,
+        "min_row_slack": 0,
+        "min_strict_lift_gap": 228,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "d8b8a8fae552949b616d90e240d6f78ad18fea845cd84e429acccd685c4a7077"
+      }
+    },
+    {
+      "id": "20261211T145202-3cc70223c7",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9205,
+        "hi_tick": 9257,
+        "rows": 1162261467,
+        "min_weight": 307154,
+        "max_weight": 1455669458,
+        "min_row_slack": 1,
+        "min_strict_lift_gap": 430,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "0553503429abe2d8cffe797dc23a20201d69b4d917e54abcf6deb2d7115cade2"
+      }
+    },
+    {
+      "id": "20261211T144002-6c3dcd7b78",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9258,
+        "hi_tick": 9363,
+        "rows": 1162261467,
+        "min_weight": 275839,
+        "max_weight": 1461920640,
+        "min_row_slack": 0,
+        "min_strict_lift_gap": 747,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "d5fcd3e0d6563c91ca1c5667ea83d2b868cc8d9df0ea88c4cda99e0db1d3ae55"
+      }
+    },
+    {
+      "id": "20261211T142710-2f11594539",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9364,
+        "hi_tick": 9575,
+        "rows": 1162261467,
+        "min_weight": 222477,
+        "max_weight": 1474509189,
+        "min_row_slack": 2,
+        "min_strict_lift_gap": 1183,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "1c036ec01d049da22c850528365e3d529000b445412689349ab88cc4d583ed2b"
+      }
+    },
+    {
+      "id": "20261211T141254-fd9edc1eef",
+      "verification": {
+        "status": "PASS",
+        "kind": "upper",
+        "level": 20,
+        "lo_tick": 9576,
+        "hi_tick": 10000,
+        "rows": 1162261467,
+        "min_weight": 144118,
+        "max_weight": 1500090504,
+        "min_row_slack": 0,
+        "min_strict_lift_gap": 1384,
+        "denominator": 1000000000,
+        "certificate_manifest_sha256": "80a81e0f8ada24d358fc78a7e5abbf0f030f20b1e9596d6e09a7d5f5d175b14d"
+      }
+    }
+  ]
+}

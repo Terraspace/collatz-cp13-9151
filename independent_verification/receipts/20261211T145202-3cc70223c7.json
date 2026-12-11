@@ -1,0 +1,77 @@
+{
+  "certificate_dir": "D:\\collatz_lab\\CP13XA\\runs\\main\\attempts\\20261211T145202-3cc70223c7\\certificate",
+  "manifest_sha256": "0553503429abe2d8cffe797dc23a20201d69b4d917e54abcf6deb2d7115cade2",
+  "manifest": {
+    "version": "cp13xa-cert-v1",
+    "grid": 10000,
+    "denominator": 1000000000,
+    "kind": "upper",
+    "level": 20,
+    "lo_tick": 9205,
+    "hi_tick": 9257,
+    "coefficients": [
+      279128241,
+      767350699,
+      1455484814
+    ],
+    "sha256": {
+      "c.npy": "da7086a80db8af91565052cc1ba0be1b06e96bc7aff417b2429b1a33c4a44e54",
+      "d.npy": "80e1e639aaef8f31659f6bae0d49fa06e38764b28216da291995cb95479010bf"
+    }
+  },
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "coefficient_tests": {
+    "A>=Q(1/4)^lo": true,
+    "B>=Q(3/4)^lo": true,
+    "H>=Q(3/2)^hi": true,
+    "A<Q": true
+  },
+  "tightest_valid_coefficients": [
+    279128241,
+    767350699,
+    1455484814
+  ],
+  "coefficients_equal_tightest": true,
+  "c": {
+    "npy_version": "1.0",
+    "descr": "<i8",
+    "fortran_order": false,
+    "shape": [
+      1162261467
+    ],
+    "file_bytes": 9298091864,
+    "min": 307154,
+    "max": 1455669458,
+    "sha256": "da7086a80db8af91565052cc1ba0be1b06e96bc7aff417b2429b1a33c4a44e54"
+  },
+  "c_sha256_matches_manifest": true,
+  "d": {
+    "npy_version": "1.0",
+    "descr": "<i8",
+    "fortran_order": false,
+    "shape": [
+      387420489
+    ],
+    "file_bytes": 3099364040,
+    "min": 307614,
+    "max": 1000000000,
+    "sha256": "80e1e639aaef8f31659f6bae0d49fa06e38764b28216da291995cb95479010bf"
+  },
+  "d_sha256_matches_manifest": true,
+  "rows_checked": 1162261467,
+  "row_class_counts_mod9": {
+    "2": 387420489,
+    "5": 387420489,
+    "8": 387420489
+  },
+  "min_row_slack": 1,
+  "min_row_slack_at_index": 1084216268,
+  "lift_gaps_checked": 387420489,
+  "min_strict_lift_gap": 430,
+  "min_lift_gap_at_index": 157080274,
+  "row_seconds": 155.5,
+  "total_seconds": 222.8,
+  "status": "PASS"
+}

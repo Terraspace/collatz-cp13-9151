@@ -1,0 +1,15 @@
+lower: [('lower', 9151, 9151, '20261211T162031-f169bb1343', True)]
+upper 9152..9152  manifest pinned by index: True
+upper 9153..9154  manifest pinned by index: True
+upper 9155..9157  manifest pinned by index: True
+upper 9158..9164  manifest pinned by index: True
+upper 9165..9177  manifest pinned by index: True
+upper 9178..9204  manifest pinned by index: True
+upper 9205..9257  manifest pinned by index: True
+upper 9258..9363  manifest pinned by index: True
+upper 9364..9575  manifest pinned by index: True
+upper 9576..10000  manifest pinned by index: True
+manifests all pinned: True
+upper ticks: 849 distinct: 849 min 9152 max 10000
+exact cover of 9152..10000 with no overlap: True
+lower tick 9151 and upper starts at 9152: True

@@ -1,0 +1,1 @@
+Windows-10-10.0.19045-SP0 | AMD64 Family 23 Model 1 Stepping 1, AuthenticAMD | cores 16 threads 32 | RAM 31.9 GiB | Python 3.14.3 | NumPy 2.4.4

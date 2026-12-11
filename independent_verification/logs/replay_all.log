@@ -1,0 +1,110 @@
+16:53:48 START 20261211T162031-f169bb1343
+16:53:50 lower 9151 9151 coefficient tests {'A<=Q(1/4)^b': True, 'B<=Q(3/4)^b': True, 'H<=Q(3/2)^b': True}
+16:54:39   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 342581, 'max': 1449447411, 'sha256': 'fead69ffda4bf63691ac417bb345107e24e63ab3db1467c94703cf23beebad4d'}
+16:54:41   rows             0/1,162,261,467  running min slack 288
+16:55:20   rows   268,435,456/1,162,261,467  running min slack 32
+16:55:58   rows   536,870,912/1,162,261,467  running min slack 32
+16:56:37   rows   805,306,368/1,162,261,467  running min slack 32
+16:57:15   rows 1,073,741,824/1,162,261,467  running min slack 32
+16:57:25   RESULT PASS min slack 32 lift gap None 216.9s
+16:57:26 START 20261211T161147-14ce43bc36
+16:57:27 upper 9152 9152 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+16:58:17   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 341974, 'max': 1449505832, 'sha256': '58b728485b8f9107def44a2b3b291e0ca25a9558c4fa63f8b77dffdfcb764d4d'}
+16:58:34   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 341990, 'max': 1000000000, 'sha256': 'c75b04e9f2c85dc8cd8fa5870ab3151901bc5db468f9b0d2ceb4a738955abf32'}
+16:58:36   rows             0/1,162,261,467  running min slack 66
+16:59:11   rows   268,435,456/1,162,261,467  running min slack 14
+16:59:46   rows   536,870,912/1,162,261,467  running min slack 2
+17:00:20   rows   805,306,368/1,162,261,467  running min slack 2
+17:00:53   rows 1,073,741,824/1,162,261,467  running min slack 2
+17:01:23   RESULT PASS min slack 2 lift gap 14 237.2s
+17:01:24 START 20261211T155831-d57150dabb
+17:01:26 upper 9153 9154 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:02:16   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 341278, 'max': 1449622971, 'sha256': '5edb07fe58402d2a1e6c933365a1a2834508a969c1b4220414b65041e9ddde4d'}
+17:02:33   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 341302, 'max': 1000000000, 'sha256': '23fe7be2331ca808aaadb41d315d1c8e8385287c61a6088587bb93deba02f846'}
+17:02:35   rows             0/1,162,261,467  running min slack 233
+17:03:09   rows   268,435,456/1,162,261,467  running min slack 5
+17:03:43   rows   536,870,912/1,162,261,467  running min slack 1
+17:04:17   rows   805,306,368/1,162,261,467  running min slack 0
+17:04:50   rows 1,073,741,824/1,162,261,467  running min slack 0
+17:05:21   RESULT PASS min slack 0 lift gap 22 236.7s
+17:05:22 START 20261211T154550-c6cdec4c58
+17:05:24 upper 9155 9157 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:06:14   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 340009, 'max': 1449798571, 'sha256': '5103fbe4bdee1f73f95f0b038c985316e095f5dc7a46250fdc3a7050ca9e1d40'}
+17:06:31   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 340060, 'max': 1000000000, 'sha256': '82f99e67c2f718494affa8bbf94c39bd500cedcfeddef37b396563dba1a0489b'}
+17:06:33   rows             0/1,162,261,467  running min slack 141
+17:07:06   rows   268,435,456/1,162,261,467  running min slack 0
+17:07:40   rows   536,870,912/1,162,261,467  running min slack 0
+17:08:12   rows   805,306,368/1,162,261,467  running min slack 0
+17:08:44   rows 1,073,741,824/1,162,261,467  running min slack 0
+17:09:13   RESULT PASS min slack 0 lift gap 43 231.1s
+17:09:14 START 20261211T153137-03dd428bb8
+17:09:16 upper 9158 9164 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:10:06   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 337852, 'max': 1450208844, 'sha256': '0f879e5f6b1b362fcf2e6cc0efedb26f468244fc1cc2aba374a877063b9366c1'}
+17:10:22   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 337921, 'max': 1000000000, 'sha256': 'f768a663b563ce39eeb0a85d97c958a29591fd416302f3c9279fbf6701e6614b'}
+17:10:25   rows             0/1,162,261,467  running min slack 92
+17:10:58   rows   268,435,456/1,162,261,467  running min slack 4
+17:11:32   rows   536,870,912/1,162,261,467  running min slack 4
+17:12:04   rows   805,306,368/1,162,261,467  running min slack 2
+17:12:35   rows 1,073,741,824/1,162,261,467  running min slack 2
+17:13:02   RESULT PASS min slack 2 lift gap 60 226.8s
+17:13:02 START 20261211T151911-80ab23d435
+17:13:04 upper 9165 9177 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:13:52   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 333188, 'max': 1450970712, 'sha256': '4bae916fc3883673cc5c3b0577549ef9fc42efb64074d94390713d98fae02568'}
+17:14:09   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 333325, 'max': 1000000000, 'sha256': 'a941d642fa83eff2211738b8da9ff5dbbfade68fa3cd2eb3f3287d39cad0c621'}
+17:14:11   rows             0/1,162,261,467  running min slack 7
+17:14:43   rows   268,435,456/1,162,261,467  running min slack 7
+17:15:15   rows   536,870,912/1,162,261,467  running min slack 7
+17:15:46   rows   805,306,368/1,162,261,467  running min slack 7
+17:16:19   rows 1,073,741,824/1,162,261,467  running min slack 2
+17:16:46   RESULT PASS min slack 2 lift gap 121 223.4s
+17:16:47 START 20261211T150630-4862f882c0
+17:16:48 upper 9178 9204 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:17:37   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 324384, 'max': 1452554820, 'sha256': '6720af0cc11232388bd38f16da93fff811f05607b2e8dbd0a4b3d8566c9eb93a'}
+17:17:54   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 324626, 'max': 1000000000, 'sha256': 'f49fa1248792dc9a2a5b114c2a63ae4e281029fd5e515948c2d7831fd9768ec1'}
+17:17:57   rows             0/1,162,261,467  running min slack 47
+17:18:29   rows   268,435,456/1,162,261,467  running min slack 6
+17:19:03   rows   536,870,912/1,162,261,467  running min slack 6
+17:19:36   rows   805,306,368/1,162,261,467  running min slack 3
+17:20:09   rows 1,073,741,824/1,162,261,467  running min slack 0
+17:20:36   RESULT PASS min slack 0 lift gap 228 228.6s
+17:20:37 START 20261211T145202-3cc70223c7
+17:20:38 upper 9205 9257 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:21:27   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 307154, 'max': 1455669458, 'sha256': 'da7086a80db8af91565052cc1ba0be1b06e96bc7aff417b2429b1a33c4a44e54'}
+17:21:44   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 307614, 'max': 1000000000, 'sha256': '80e1e639aaef8f31659f6bae0d49fa06e38764b28216da291995cb95479010bf'}
+17:21:47   rows             0/1,162,261,467  running min slack 38
+17:22:20   rows   268,435,456/1,162,261,467  running min slack 8
+17:22:51   rows   536,870,912/1,162,261,467  running min slack 5
+17:23:22   rows   805,306,368/1,162,261,467  running min slack 5
+17:23:53   rows 1,073,741,824/1,162,261,467  running min slack 1
+17:24:20   RESULT PASS min slack 1 lift gap 430 222.8s
+17:24:21 START 20261211T144002-6c3dcd7b78
+17:24:22 upper 9258 9363 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:25:11   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 275839, 'max': 1461920640, 'sha256': '4c89684439d012678ff7b4347f9103e99d1e935425da218091498cdd2043faf5'}
+17:25:27   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 276638, 'max': 1000000000, 'sha256': '8d8573cd70bd2e376807cd00c5cedcfd41dd773119d2c5e2a9c46622656e1a00'}
+17:25:30   rows             0/1,162,261,467  running min slack 117
+17:26:02   rows   268,435,456/1,162,261,467  running min slack 17
+17:26:33   rows   536,870,912/1,162,261,467  running min slack 1
+17:27:06   rows   805,306,368/1,162,261,467  running min slack 1
+17:27:38   rows 1,073,741,824/1,162,261,467  running min slack 0
+17:28:05   RESULT PASS min slack 0 lift gap 747 224.1s
+17:28:06 START 20261211T142710-2f11594539
+17:28:07 upper 9364 9575 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:28:56   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 222477, 'max': 1474509189, 'sha256': 'c52af2620ae3b9ee01352335df8352c5fa8a114a7642612b64790361c81c3b50'}
+17:29:13   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 223744, 'max': 1000000000, 'sha256': '2ba598d752cae1b3f5cd7fb4e5972bf143688971236d302cde92e36acbbae02a'}
+17:29:15   rows             0/1,162,261,467  running min slack 22
+17:29:48   rows   268,435,456/1,162,261,467  running min slack 9
+17:30:21   rows   536,870,912/1,162,261,467  running min slack 2
+17:30:53   rows   805,306,368/1,162,261,467  running min slack 2
+17:31:26   rows 1,073,741,824/1,162,261,467  running min slack 2
+17:31:54   RESULT PASS min slack 2 lift gap 1183 228.4s
+17:31:55 START 20261211T141254-fd9edc1eef
+17:31:57 upper 9576 10000 coefficient tests {'A>=Q(1/4)^lo': True, 'B>=Q(3/4)^lo': True, 'H>=Q(3/2)^hi': True, 'A<Q': True}
+17:32:46   c.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [1162261467], 'file_bytes': 9298091864, 'min': 144118, 'max': 1500090504, 'sha256': 'f62dc50a72e9fce7bc76e3f5e3aa7e8f337eb1a098fb9315a067d5d82e718cd4'}
+17:33:02   d.npy read {'npy_version': '1.0', 'descr': '<i8', 'fortran_order': False, 'shape': [387420489], 'file_bytes': 3099364040, 'min': 145717, 'max': 1000000000, 'sha256': 'a50729e8c6979acfb04c17dadd38db4c96111b5cf86d82dbf29bc902cbda13c4'}
+17:33:04   rows             0/1,162,261,467  running min slack 28
+17:33:37   rows   268,435,456/1,162,261,467  running min slack 0
+17:34:09   rows   536,870,912/1,162,261,467  running min slack 0
+17:34:41   rows   805,306,368/1,162,261,467  running min slack 0
+17:35:13   rows 1,073,741,824/1,162,261,467  running min slack 0
+17:35:41   RESULT PASS min slack 0 lift gap 1384 225.2s
+17:35:42 ALL DONE

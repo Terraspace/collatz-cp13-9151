@@ -1,0 +1,5 @@
+command: python selftest.py
+Fri Dec 11 17:36:34 GMTST 2026
+{'lower_ok': 'PASS', 'lower_bad_row': 'FAIL', 'lower_bad_coef': 'FAIL', 'upper_ok': 'PASS', 'upper_bad_gap': 'FAIL', 'upper_bad_coef': 'FAIL'}
+SELFTEST PASS
+Fri Dec 11 17:36:46 GMTST 2026

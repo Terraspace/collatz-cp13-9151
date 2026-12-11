@@ -1,0 +1,493 @@
+{
+  "last_resource_stop": null,
+  "version": "cp13xa-local-v1",
+  "backend": "cp13xa3-native-v1",
+  "grid": 10000,
+  "verification_mode": "recorded",
+  "verification_note": "Recorded PASS results; no fresh payload hashes or row replay",
+  "scope": "Fixed CP13 grammar and finite residue potential only. Inherited lower certificates lift exactly. Upper intervals are level-specific. No global exponent optimum, density-one or Collatz claim.",
+  "levels": [
+    {
+      "level": 12,
+      "active_weights": 177147,
+      "estimated_ram_gib": 0.251,
+      "jacobi_ram_gib": 0.253,
+      "best_certified_tick": 8531,
+      "best_certified_beta": 0.8531,
+      "upper_intervals": [
+        [
+          8600,
+          8600
+        ],
+        [
+          9252,
+          10000
+        ],
+        [
+          8877,
+          9251
+        ],
+        [
+          8690,
+          8876
+        ],
+        [
+          8596,
+          8689
+        ],
+        [
+          8549,
+          8595
+        ],
+        [
+          8535,
+          8537
+        ],
+        [
+          8538,
+          8548
+        ],
+        [
+          8532,
+          8533
+        ],
+        [
+          8534,
+          8534
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 8531,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 13,
+      "active_weights": 531441,
+      "estimated_ram_gib": 0.253,
+      "jacobi_ram_gib": 0.259,
+      "best_certified_tick": 8630,
+      "best_certified_beta": 0.863,
+      "upper_intervals": [
+        [
+          8951,
+          9300
+        ],
+        [
+          9301,
+          10000
+        ],
+        [
+          8776,
+          8950
+        ],
+        [
+          8689,
+          8775
+        ],
+        [
+          8667,
+          8688
+        ],
+        [
+          8645,
+          8666
+        ],
+        [
+          8634,
+          8644
+        ],
+        [
+          8632,
+          8633
+        ],
+        [
+          8631,
+          8631
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 8630,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 14,
+      "active_weights": 1594323,
+      "estimated_ram_gib": 0.258,
+      "jacobi_ram_gib": 0.278,
+      "best_certified_tick": 8724,
+      "best_certified_beta": 0.8724,
+      "upper_intervals": [
+        [
+          9351,
+          10000
+        ],
+        [
+          9026,
+          9350
+        ],
+        [
+          8864,
+          9025
+        ],
+        [
+          8783,
+          8863
+        ],
+        [
+          8742,
+          8782
+        ],
+        [
+          8732,
+          8741
+        ],
+        [
+          8727,
+          8731
+        ],
+        [
+          8725,
+          8726
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 8724,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 15,
+      "active_weights": 4782969,
+      "estimated_ram_gib": 0.274,
+      "jacobi_ram_gib": 0.333,
+      "best_certified_tick": 8812,
+      "best_certified_beta": 0.8812,
+      "upper_intervals": [
+        [
+          9363,
+          10000
+        ],
+        [
+          9044,
+          9362
+        ],
+        [
+          8885,
+          9043
+        ],
+        [
+          8845,
+          8884
+        ],
+        [
+          8825,
+          8844
+        ],
+        [
+          8820,
+          8824
+        ],
+        [
+          8815,
+          8819
+        ],
+        [
+          8813,
+          8814
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 8812,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 16,
+      "active_weights": 14348907,
+      "estimated_ram_gib": 0.321,
+      "jacobi_ram_gib": 0.499,
+      "best_certified_tick": 8892,
+      "best_certified_beta": 0.8892,
+      "upper_intervals": [
+        [
+          9407,
+          10000
+        ],
+        [
+          9110,
+          9406
+        ],
+        [
+          8962,
+          9109
+        ],
+        [
+          8925,
+          8961
+        ],
+        [
+          8907,
+          8924
+        ],
+        [
+          8898,
+          8906
+        ],
+        [
+          8896,
+          8897
+        ],
+        [
+          8895,
+          8895
+        ],
+        [
+          8894,
+          8894
+        ],
+        [
+          8893,
+          8893
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 8892,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 17,
+      "active_weights": 43046721,
+      "estimated_ram_gib": 0.464,
+      "jacobi_ram_gib": 0.998,
+      "best_certified_tick": 8966,
+      "best_certified_beta": 0.8966,
+      "upper_intervals": [
+        [
+          9447,
+          10000
+        ],
+        [
+          9170,
+          9446
+        ],
+        [
+          9032,
+          9169
+        ],
+        [
+          8998,
+          9031
+        ],
+        [
+          8981,
+          8997
+        ],
+        [
+          8972,
+          8980
+        ],
+        [
+          8968,
+          8971
+        ],
+        [
+          8967,
+          8967
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 8966,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 18,
+      "active_weights": 129140163,
+      "estimated_ram_gib": 0.891,
+      "jacobi_ram_gib": 2.495,
+      "best_certified_tick": 9032,
+      "best_certified_beta": 0.9032,
+      "upper_intervals": [
+        [
+          9517,
+          10000
+        ],
+        [
+          9275,
+          9516
+        ],
+        [
+          9154,
+          9274
+        ],
+        [
+          9094,
+          9153
+        ],
+        [
+          9064,
+          9093
+        ],
+        [
+          9049,
+          9063
+        ],
+        [
+          9041,
+          9048
+        ],
+        [
+          9037,
+          9040
+        ],
+        [
+          9035,
+          9036
+        ],
+        [
+          9034,
+          9034
+        ],
+        [
+          9033,
+          9033
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 9032,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 19,
+      "active_weights": 387420489,
+      "estimated_ram_gib": 2.174,
+      "jacobi_ram_gib": 6.985,
+      "best_certified_tick": 9094,
+      "best_certified_beta": 0.9094,
+      "upper_intervals": [
+        [
+          9517,
+          10000
+        ],
+        [
+          9275,
+          9516
+        ],
+        [
+          9154,
+          9274
+        ],
+        [
+          9124,
+          9153
+        ],
+        [
+          9109,
+          9123
+        ],
+        [
+          9102,
+          9108
+        ],
+        [
+          9098,
+          9101
+        ],
+        [
+          9096,
+          9097
+        ],
+        [
+          9095,
+          9095
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 9094,
+      "grid_maximum_proved_through_tick": 10000
+    },
+    {
+      "level": 20,
+      "active_weights": 1162261467,
+      "estimated_ram_gib": 6.023,
+      "jacobi_ram_gib": 20.456,
+      "best_certified_tick": 9151,
+      "best_certified_beta": 0.9151,
+      "upper_intervals": [
+        [
+          9576,
+          10000
+        ],
+        [
+          9364,
+          9575
+        ],
+        [
+          9258,
+          9363
+        ],
+        [
+          9205,
+          9257
+        ],
+        [
+          9178,
+          9204
+        ],
+        [
+          9165,
+          9177
+        ],
+        [
+          9158,
+          9164
+        ],
+        [
+          9155,
+          9157
+        ],
+        [
+          9153,
+          9154
+        ],
+        [
+          9152,
+          9152
+        ]
+      ],
+      "unresolved_grid_count": 0,
+      "highest_unresolved_tick": null,
+      "unresolved_intervals": [],
+      "recorded_upper_coverage_complete": true,
+      "exact_grid_maximum_tick": 9151,
+      "grid_maximum_proved_through_tick": 10000
+    }
+  ],
+  "attempts": 196,
+  "certified_lower": 13,
+  "certified_upper": 83,
+  "unknown": 1,
+  "interval_splits": 99,
+  "pending_interrupted": 1
+}

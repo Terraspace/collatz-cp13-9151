@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "level": 12,
+  "beta": "0.8501",
+  "rows": 177147,
+  "min_weight": 1002272585,
+  "max_weight": 142502368294,
+  "min_slack": 14848,
+  "weights_sha256": "ed92c81312d60ac09688c332893368789582b28ecdd7b70d2fec6d4af5fda077"
+}

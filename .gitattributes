@@ -1,0 +1,2 @@
+# Preserve reviewed and checksum-pinned bytes across platforms.
+* -text

@@ -1,0 +1,8 @@
+Recorded: 2026-12-11T17:36:18
+OS: Windows-10-10.0.19045-SP0
+CPU: AMD Ryzen Threadripper 1950X 16-Core Processor | 16 cores / 32 threads
+RAM: 31.9 GiB
+Python: 3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)] | C:\Python314\python.exe
+NumPy: 2.4.4 | psutil: 7.2.2
+Data disk D: total 9.1 TiB
+Replay process: single-threaded NumPy, peak RSS about 6 GiB (c held as int32 after exact range check; d likewise)

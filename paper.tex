@@ -1,0 +1,152 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\N}{\mathbb N}
+\title{An Exact Certificate for a $0.9151$ Lower-Bound Exponent for Collatz Predecessor Sets}
+\author{Collatz research project (CP13-XA3)\\Independently replayed research release; AI-assisted development}
+\date{11 December 2026 --- source release v0.9151}
+\begin{document}
+\maketitle
+\begin{abstract}
+We document an independently replayed finite integer certificate and a direct reverse-tree argument establishing $\pi_a(X)\ge c_a X^{9151/10000}$ for every fixed positive integer $a$ not divisible by three, with $c_a>0$ and all sufficiently large $X$. The certificate contains $3^{19}=1162261467$ positive integer weights indexed by residues modulo $3^{20}$. Two separately written checkers report exact integer checks of all rows; approximate arithmetic is confined to candidate generation. Ten upper certificates exclude every higher grid point through one for the same finite residue system. An AI-assisted clean-room review reconstructed the analytic proof and replayed all eleven witnesses, including 12,784,876,137 row inequalities and 3,874,204,890 strict lift gaps. The original binary payloads must be distributed separately for third-party replay. The analytic transfer uses a nonperiodic root and a finite first-exit tree, avoiding any assumption of universal convergence or absence of other cycles. This is an archival checkpoint exceeding the classical $0.84$ benchmark, not a priority claim or a proof of the Collatz conjecture.
+\end{abstract}
+\section{Setting and statement}
+Let $U:\N_{>0}\to\N_{>0}$ be the shortcut map
+\[U(n)=\begin{cases}n/2& n\equiv0\pmod2,\\(3n+1)/2& n\equiv1\pmod2.\end{cases}\]
+Define $\pi_a(X)=\#\{n\in\N_{>0}:n<X,\ \exists j\ge0,\ U^j(n)=a\}$. The strict cutoff is intentional. For the ordinary map, whose odd step is $3n+1$, every shortcut path is also an ordinary path. Thus the lower bound transfers to ordinary predecessor counts without requiring equality of the two counts for arbitrary even targets.
+\begin{theorem}\label{main} For each $a>0$ with $3\nmid a$, there exist $c_a>0$ and $X_a$ such that for all real $X\ge X_a$,
+\[\pi_a(X)\ge c_a X^{\beta},\qquad \beta=9151/10000.\]
+In particular $\pi_a(X)\ge X^{0.9150}$ eventually.
+\end{theorem}
+The underlying residue inequalities are those familiar from Krasikov and Lagarias \cite{KL}. Our checkpoint uses a finite weight vector and proves its sufficiency directly. It does not require a separate theorem about advanced difference inequalities.
+\section{Retained inverse branches}
+For $x>0$ with $x\equiv2\pmod3$, retain the following children:
+\[\begin{array}{c|c|c}
+\text{condition}&\text{child}&\text{inverse code}\\\hline
+\text{all}&4x&EE\\
+x\equiv2\pmod9&(4x-2)/3&OE\\
+x\equiv8\pmod9&(2x-1)/3&O
+\end{array}\]
+Here $E$ is an inverse even shortcut, $x\mapsto 2x$; $O$ is an inverse odd shortcut, $x\mapsto(2x-1)/3$, when integral and odd. Codes are read from the root toward the child. When $x\equiv2\pmod9$, the odd inverse is $1\pmod3$, and its double is $2\pmod3$. When $x\equiv8\pmod9$, the odd inverse itself is $2\pmod3$. Both are positive integers, since the smallest eligible values are 2 and 8 respectively. In the remaining class $5\pmod9$ we retain only $4x$.
+Each child reaches its parent in one or two shortcuts. The retained codes at any parent are prefix-free. The ratios of child to parent are bounded above respectively by $4,4/3,2/3$. In particular a child is at most four times its parent; no monotonicity of the values along a path is claimed.
+\section{Finite certificate}
+Put $M=3^{20}=3486784401$, $R=M/3=1162261467$, and $L=R/3=387420489$. The vector $C$ has positive integer entries $C_r$ for residues $r=2,5,\ldots,M-1$. In the NPY representation, $C_r$ is at zero-based index $\lfloor r/3\rfloor$.
+For a residue $s\equiv2\pmod3$ modulo $R$, define
+\[\underline C(s)=\min_{j=0,1,2} C_{s+jR},\quad 0\le s<R.\]
+The three lifts exhaust all possible residues of the child modulo $M$ when only the parent residue modulo $M$ is known. Indeed replacing $x$ by $x+M$ changes a divided child by $4R$ or $2R$, so its class modulo $R$ is unchanged.
+Let
+\[Q=10^9,\quad A=281225632,\quad B=768543691,\quad H=1449242665.\]
+The certificate checks for each eligible residue $r$:
+\begin{equation}\label{row}
+QC_r\le A C_{4r\bmod M}+\begin{cases}
+B\underline C(((4r-2)/3)\bmod R)&r\equiv2\pmod9,\\
+0&r\equiv5\pmod9,\\
+H\underline C(((2r-1)/3)\bmod R)&r\equiv8\pmod9.
+\end{cases}
+\end{equation}
+The coefficients are conservative rational lower bounds:
+\[A/Q\le(1/4)^\beta,\quad B/Q\le(3/4)^\beta,\quad H/Q\le(3/2)^\beta.\]
+For each pair $(u,v)=(1,4),(3,4),(3,2)$ and corresponding coefficient $w$, the exact test is
+\[w^{10000}v^{9151}\le Q^{10000}u^{9151}.\]
+All quantities are positive; raising to the positive integer power preserves the comparison. No floating-point logarithm or numerical tolerance is part of the acceptance test.
+\section{Local mass inequality}
+For every retained vertex define $m(x)=C_{x\bmod M}x^{-\beta}$. Write $\mathcal B(x)$ for its retained children.
+\begin{lemma} For every positive $x\equiv2\pmod3$, $m(x)\le\sum_{y\in\mathcal B(x)}m(y)$.\end{lemma}
+\begin{proof}
+For $y=4x$ the mass is $C_{4x\bmod M}4^{-\beta}x^{-\beta}$. For the second child, when present, its residue weight is at least the corresponding lift minimum, and $y/x\le4/3$ or $2/3$. Since $\beta>0$, the respective factors $(y/x)^{-\beta}$ are at least $(3/4)^\beta$ or $(3/2)^\beta$. Replace these factors by their conservative rational bounds and apply \eqref{row} after division by $Q$ and multiplication by $x^{-\beta}$.\end{proof}
+The smaller child causes no difficulty: the inequality concerns mass, not induction on the numerical value of $x$.
+\section{Distinctness and first-exit proof}
+\begin{lemma} For every eligible target $a$, some $b=2^h a$ is congruent to $2\pmod3$ and nonperiodic under $U$.\end{lemma}
+\begin{proof} Powers of two alternate modulo three, so infinitely many $h$ satisfy the residue requirement. All such $b$ reach $a$ after $h$ even shortcuts. If any $b$ is periodic then $a$ lies on its cycle and $b$ belongs to that same finite cycle. Thus only finitely many of the distinct candidates can be periodic.\end{proof}
+\begin{lemma} The retained inverse tree rooted at this $b$ has no repeated integer labels.\end{lemma}
+\begin{proof} If the same integer $z$ occurs at two paths with different total shortcut lengths $p<q$, then $U^p(z)=U^q(z)=b$, so $U^{q-p}(b)=b$, contrary to nonperiodicity. If lengths agree, determinism of $U$ gives the identical forward parity sequence, and therefore the identical reversed sequence. Prefix-freeness at each parent uniquely parses the reversed sequence into retained branch codes. Hence the two paths are the same. Moreover, no retained vertex is periodic, since each reaches the nonperiodic root. In particular the retained self-loop at 2 never occurs in this tree.\end{proof}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Fix such a root $b$. For any real $Z\ge b$ expand the retained tree only until a path first reaches a vertex greater than $Z$. All internal vertices have distinct positive integer labels at most $Z$. There are therefore finitely many internal vertices. Each has one or two children and no internal vertex is a leaf; the stopped tree is finite and every leaf has label in $(Z,4Z]$.
+By successive expansion of internal vertices and the local mass inequality, the sum of leaf masses is at least $m(b)$. Put $C_{\max}=\max_r C_r$. Every leaf has mass at most $C_{\max} Z^{-\beta}$. If $K$ is the number of leaves, then
+\[K\ge \frac{C_{b\bmod M}}{C_{\max}}b^{-\beta}Z^\beta.\]
+Each distinct leaf reaches $b$, hence $a$. For $X\ge 5b$, choose $Z=X/5$, so every leaf is strictly below $X$. Thus $X_a=5b$ is sufficient, and we obtain the explicit positive constant
+\[c_a=\frac{C_{b\bmod M}}{C_{\max}}(5b)^{-\beta}.\]
+Finally $c_aX^{\beta}\ge X^{0.9150}$ whenever $X^{1/10000}\ge 1/c_a$. This yields the stated eventual unit-coefficient bound.\end{proof}
+The use of $X/5$ rather than $X/4$ avoids ambiguity at the strict upper cutoff. The proof applies independently to every eligible target and never assumes that the target itself reaches 1.
+\section{Upper certificates and the discrete maximum}
+For fixed $\beta$, let $\alpha=4^{-\beta}$, $\kappa=(3/4)^\beta$, $\eta=(3/2)^\beta$. Write $i=\lfloor r/3\rfloor$, $P(i)=4i+2\bmod R$ and $D_j=\min(C_j,C_{j+L},C_{j+2L})$ in zero-based array notation. Define $F(d)_i$ to be $\kappa d_{4j\bmod L}$ for $i=3j$, $\eta d_{(2j+1)\bmod L}$ for $i=3j+2$, and zero otherwise. The lower system in real coefficients is $C\le \alpha PC+F(D)$, where $(PC)_i=C_{P(i)}$. This is a finite sufficient system, not a necessary condition for predecessor growth.
+
+For an interval $[\ell,u]$ of exponent ticks, choose rational upper bounds $A/Q,B/Q,H/Q$ at $\ell/10000,\ell/10000,u/10000$, respectively. The first two functions decrease and the third increases, so the bounds hold throughout the interval. Use $\widehat\alpha=A/Q$ and $\widehat F$ with the upper coefficients. An upper witness consists of positive integer arrays $c$ (length $R$) and $d$ (length $L$) satisfying
+\begin{equation}\label{upper}
+ c\ge\widehat\alpha Pc+\widehat F(d),\qquad
+ \min(c_j,c_{j+L},c_{j+2L})<d_j\quad(0\le j<L).
+\end{equation}
+\begin{lemma}If \eqref{upper} holds with positive $c,d$ and positive upper coefficients, with $\widehat\alpha<1$, no positive real lower-system potential exists for any exponent in the interval.\end{lemma}
+\begin{proof}Suppose $v>0$ satisfies the lower system, and write $e_j=\min(v_j,v_{j+L},v_{j+2L})$. Set $t=\max_j e_j/d_j>0$. Monotonicity and coefficient domination yield $v\le\widehat\alpha Pv+t\widehat F(d)$. Subtracting $tc$ gives $v-tc\le\widehat\alpha P(v-tc)$. If the maximum coordinate of $v-tc$ were positive, it would be at most $\widehat\alpha$ times itself, a contradiction. Thus $v\le tc$. Taking lift minima gives $e_j\le t\min(c_j,c_{j+L},c_{j+2L})<td_j$ for every $j$, contradicting the attaining index in the definition of $t$.
+\end{proof}
+The upper row slack is the integer left side minus the integer right side; the lift gap is $d_j-\min(c_j,c_{j+L},c_{j+2L})$. Nonnegative row slack and strictly positive lift gap suffice. The reverse coefficient tests use $\ge$ in the exact integer-power comparison, with the endpoint exponent chosen as above. No monotonicity of feasibility as a function of $\beta$ is required.
+
+\section{Level-20 results and independent replay}
+The local review packet records the following lower witness at tick 9151. The clean-room replay confirmed its manifest and array digests, the exact integer coefficients, every row and the minimum slack.
+\begin{center}\begin{tabular}{lr}\toprule
+Quantity&Recorded value\\\midrule
+Level&20\\
+Positive integer weights&1,162,261,467\\
+Minimum weight&342,581\\
+Maximum weight&1,449,447,411\\
+Minimum integer row slack&32\\
+Failed rows&0 (PASS)\\
+Numerical iterations&35\\
+Numerical runtime (seconds)&416.7144\\
+Candidate reconstruction (seconds)&69.4670\\
+Hash and exact verification (seconds)&130.7038\\\bottomrule\end{tabular}\end{center}
+Ten upper witnesses cover ticks 9152 through 10000 without gaps or overlaps. Each reports all $R$ rows and all $L$ strict lift gaps checked.
+\begin{center}\begin{tabular}{rrrr}\toprule
+First tick&Last tick&Min. row slack&Min. lift gap\\\midrule
+9152&9152&2&14\\
+9153&9154&0&22\\
+9155&9157&0&43\\
+9158&9164&2&60\\
+9165&9177&2&121\\
+9178&9204&0&228\\
+9205&9257&1&430\\
+9258&9363&0&747\\
+9364&9575&2&1183\\
+9576&10000&0&1384\\
+\bottomrule\end{tabular}\end{center}
+Together with the lower witness, these checks establish the grid maximum $0.9151$ for this finite system, as independently replayed on the original machine. The real intervals individually covered need not exhaust the real continuum above the lower bound. No continuous optimum or global upper bound on predecessor growth is claimed.
+\paragraph{Independent computational and mathematical review.}
+On 11 December 2026, an AI-assisted reviewer (Claude, Anthropic, model reported as \texttt{claude-opus-5-5}) reconstructed the analytic proof and implemented a clean-room verifier from the manuscript equations before examining the original checker. The verifier recomputed indices from residue formulas, streamed SHA-256 of the original NPY payloads, used exact integer-power coefficient comparisons, checked positivity and array shapes, and established signed 64-bit overflow bounds with unbounded integers. All eleven witnesses passed. The lower witness took 216.9 seconds; the complete replay took approximately 41.6 minutes on the owner's Windows machine (Python 3.14.3, NumPy 2.4.4). All 33 coefficients matched the tightest valid integer bounds. All row and lift minima agreed with the original records. Small-level positive and deliberately corrupted witnesses were also tested. The original review, source, receipts and logs are included under \texttt{independent\_verification/}. This is independent implementation and mathematical reconstruction, not independent hardware or human peer review. The original review's statement about a continuous threshold is not established by the discrete grid and is not adopted here.
+\section{Refinement history and reproducibility}
+\begin{center}\begin{tabular}{rrr}\toprule
+Level&Active weights&Recorded grid maximum\\\midrule
+12&177,147&0.8531\\
+13&531,441&0.8630\\
+14&1,594,323&0.8724\\
+15&4,782,969&0.8812\\
+16&14,348,907&0.8892\\
+17&43,046,721&0.8966\\
+18&129,140,163&0.9032\\
+19&387,420,489&0.9094\\
+20&1,162,261,467&0.9151\\
+\bottomrule\end{tabular}\end{center}
+Historical records below level 20 are provenance, not newly replayed certificates. A separately written numerical solver reproduced the level 12--15 grid values; this is numerical corroboration, not a certificate replay. Lower potentials lift exactly to finer residue levels by repetition: the radial residue reduces to the same coarse residue and the finer lift minimum is at least the coarse minimum. Upper witnesses are level-specific.
+
+XA3 uses a streamed native C++/OpenMP radial-cycle implementation with two reduced working vectors; the recorded level-20 RAM estimate is 6.023 GiB, excluding uncontrolled OS cache residency. Numerical candidate generation is not a premise of the proof. A separate Python/NumPy verifier hashes the manifest payloads, checks their shapes, positivity, coefficient bounds, every integer row and every strict upper lift gap. Signed 64-bit arithmetic is used only after an unbounded-integer overflow check, with a Python-integer fallback. The original arrays use little-endian signed 64-bit integers, not 32-bit integers.
+
+The recorded lower manifest SHA-256 is
+\begin{center}\small\ttfamily 7ca1cdf23dc475b917053d4de8d6e837\\d671f1750e85e461bcd4b6d1f7e8c5e2\end{center}
+The digest pins the manifest, which in turn pins the NPY payload. The source repository contains recorded metadata, both exact checkers, independent receipts, generator source and assembly scripts. The eleven level-20 certificates require 133,272,650,904 bytes (124.12 GiB) of NPY arrays, excluding manifests. They are not included in the lightweight source archive and must be supplied separately for full replay. For an assembled data directory, run \texttt{verify\_milestone.py} and \texttt{replay\_independent.py} with the certificate directory specified; the latter requires new receipts and verifies their contents. The original review and maintainer's corrections are retained in the source distribution. Instructions and pinned dependencies are provided in the README. A permanent data deposit and DOI are pending. The single lower certificate suffices for the counting theorem; the ten upper witnesses are additionally required for grid optimality. The metadata-only audit cannot verify any weight array.
+\section{Scope and subsequent research}
+Krasikov and Lagarias \cite{KL} established the classical eventual exponent $0.84$. This checkpoint establishes a stronger exponent than that benchmark, but does not claim priority. Related 2026 results are publicly reported by Sharpe and Mazur \cite{Sharpe,Mazur90}. Mazur's later positive lower natural density result and Lau's refinement \cite{MazurPD,Lau} are stronger in asymptotic order if accepted. They are not premises of our proof, nor are they independently replayed in this archive.
+In particular a bound $c_a X$ with fixed positive $c_a$ is not the assertion that the predecessor set has density one. Our sublinear power lower bound does not imply positive lower natural density. Neither this certificate nor the proof excludes cycles or unbounded trajectories. The research checkpoint is deliberately separable from any later geometric or density-based work.
+This document is an AI-assisted research manuscript and source release, not a human peer-reviewed publication. The finite witnesses have recorded original and clean-room exact-verification passes on the same machine; the raw payloads must be made available for third-party replay. The mathematical transfer is provided explicitly for scrutiny. The independent review checked the cited references, but this is not a comprehensive literature or priority audit. No Lean formalization of this checkpoint is claimed.
+\section*{Data and code availability}
+Code and independent review: the GitHub repository \texttt{collatz-cp13-9151}, release \texttt{v0.9151} (repository URL pending owner publication). Original certificate data: permanent archival dataset DOI pending deposit. Both identifiers will be inserted in a dated publication revision. The source archive alone does not contain the original large binary witnesses.
+\begin{thebibliography}{9}
+\bibitem{KL} I. Krasikov and J. C. Lagarias, Bounds for the $3x+1$ problem using difference inequalities, Acta Arith. 109 (2003), 237--258. \href{https://doi.org/10.4064/aa109-3-4}{doi:10.4064/aa109-3-4}.
+\bibitem{Sharpe} M. Sharpe, public manuscript and certificate repository, 2026. \url{https://github.com/msharpe248/collatz}.
+\bibitem{Mazur90} L. Mazur, Certified $x^{0.90}$ lower bounds for Collatz predecessor sets, v2, 17 July 2026. \url{https://www.proofatlas.ai/collatz-predecessor-090/}.
+\bibitem{MazurPD} L. Mazur, Positive lower density of Collatz predecessors, v1.0, 6 September 2026. \url{https://proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/}.
+\bibitem{Lau} K. Lau, Explicit positive lower density for the Collatz Conjecture, Hexagon, v2, 21 October 2026. \url{https://hexagonmath.org/2610.00249v2}.
+\end{thebibliography}
+\end{document}

@@ -29,7 +29,7 @@ If only the lower witness is available, use `--lower-only` in either wrapper. On
 - The source release contains no original level-20 arrays; their public archive is https://doi.org/10.5281/zenodo.25101833. The maintainer's packaging environment did not perform a fresh level-20 replay. It did verify the recorded receipts and run smaller exact tests.
 - The independent reviewer used the same physical machine as the original generator but separately wrote its numerical and exact checking implementations. No human peer review or proof-assistant formalization is claimed.
 - The historical generator supports levels 12–21; the native kernel supports 3–21 for tests. See [scaling model](docs/projection_notes.md) for explicitly hypothetical higher-level estimates; no higher-level feasibility claim is made. The clean-room witness replay is deliberately scoped to level 20; its original small self-test sets its level override internally.
-- The dataset is CC BY 4.0; this revision does not assert a separate software licence.
+- Original project software is licensed under the [MIT License](LICENSE) (see [licence scope](LICENSING.md)). The archived dataset remains CC BY 4.0. The separately supplied independent review and clean-room implementation are preserved under their existing terms; this licence does not relicense third-party material or the manuscript.
 
 ## Archived data layout
 

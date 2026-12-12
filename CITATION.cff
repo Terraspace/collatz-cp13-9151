@@ -4,9 +4,10 @@ title: "An Exact Certificate for a 0.9151 Lower-Bound Exponent for Collatz Prede
 authors:
   - family-names: Hankinson
     given-names: John
-version: "0.9151.1"
+version: "0.9151.2"
 date-released: 2026-12-12
 type: software
+license: MIT
 repository-code: "https://github.com/Terraspace/collatz-cp13-9151"
 references:
   - type: data

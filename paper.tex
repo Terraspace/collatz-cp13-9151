@@ -1,18 +1,18 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=25mm]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,hyperref}
 \hypersetup{hidelinks}
 \setlength{\emergencystretch}{2em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \newcommand{\N}{\mathbb N}
 \title{An Exact Certificate for a $0.9151$ Lower-Bound Exponent for Collatz Predecessor Sets}
-\author{Collatz research project (CP13-XA3)\\Independently replayed research release; AI-assisted development}
-\date{11 December 2026 --- source release v0.9151}
+\author{John Hankinson\\Independently replayed research release; AI-assisted development}
+\date{12 December 2026 --- publication revision v0.9151.1}
 \begin{document}
 \maketitle
 \begin{abstract}
-We document an independently replayed finite integer certificate and a direct reverse-tree argument establishing $\pi_a(X)\ge c_a X^{9151/10000}$ for every fixed positive integer $a$ not divisible by three, with $c_a>0$ and all sufficiently large $X$. The certificate contains $3^{19}=1162261467$ positive integer weights indexed by residues modulo $3^{20}$. Two separately written checkers report exact integer checks of all rows; approximate arithmetic is confined to candidate generation. Ten upper certificates exclude every higher grid point through one for the same finite residue system. An AI-assisted clean-room review reconstructed the analytic proof and replayed all eleven witnesses, including 12,784,876,137 row inequalities and 3,874,204,890 strict lift gaps. The original binary payloads must be distributed separately for third-party replay. The analytic transfer uses a nonperiodic root and a finite first-exit tree, avoiding any assumption of universal convergence or absence of other cycles. This is an archival checkpoint exceeding the classical $0.84$ benchmark, not a priority claim or a proof of the Collatz conjecture.
+We document an independently replayed finite integer certificate and a direct reverse-tree argument establishing $\pi_a(X)\ge c_a X^{9151/10000}$ for every fixed positive integer $a$ not divisible by three, with $c_a>0$ and all sufficiently large $X$. The certificate contains $3^{19}=1162261467$ positive integer weights indexed by residues modulo $3^{20}$. Two separately written checkers report exact integer checks of all rows; approximate arithmetic is confined to candidate generation. Ten upper certificates exclude every higher grid point through one for the same finite residue system. An AI-assisted clean-room review reconstructed the analytic proof and replayed all eleven witnesses, including 12,784,876,137 row inequalities and 3,874,204,890 strict lift gaps. The original binary payloads are archived separately on Zenodo for third-party replay. The analytic transfer uses a nonperiodic root and a finite first-exit tree, avoiding any assumption of universal convergence or absence of other cycles. This is an archival checkpoint exceeding the classical $0.84$ benchmark, not a priority claim or a proof of the Collatz conjecture.
 \end{abstract}
 \section{Setting and statement}
 Let $U:\N_{>0}\to\N_{>0}$ be the shortcut map
@@ -117,31 +117,53 @@ Together with the lower witness, these checks establish the grid maximum $0.9151
 \paragraph{Independent computational and mathematical review.}
 On 11 December 2026, an AI-assisted reviewer (Claude, Anthropic, model reported as \texttt{claude-opus-5-5}) reconstructed the analytic proof and implemented a clean-room verifier from the manuscript equations before examining the original checker. The verifier recomputed indices from residue formulas, streamed SHA-256 of the original NPY payloads, used exact integer-power coefficient comparisons, checked positivity and array shapes, and established signed 64-bit overflow bounds with unbounded integers. All eleven witnesses passed. The lower witness took 216.9 seconds; the complete replay took approximately 41.6 minutes on the owner's Windows machine (Python 3.14.3, NumPy 2.4.4). All 33 coefficients matched the tightest valid integer bounds. All row and lift minima agreed with the original records. Small-level positive and deliberately corrupted witnesses were also tested. The original review, source, receipts and logs are included under \texttt{independent\_verification/}. This is independent implementation and mathematical reconstruction, not independent hardware or human peer review. The original review's statement about a continuous threshold is not established by the discrete grid and is not adopted here.
 \section{Refinement history and reproducibility}
-\begin{center}\begin{tabular}{rrr}\toprule
-Level&Active weights&Recorded grid maximum\\\midrule
-12&177,147&0.8531\\
-13&531,441&0.8630\\
-14&1,594,323&0.8724\\
-15&4,782,969&0.8812\\
-16&14,348,907&0.8892\\
-17&43,046,721&0.8966\\
-18&129,140,163&0.9032\\
-19&387,420,489&0.9094\\
-20&1,162,261,467&0.9151\\
-\bottomrule\end{tabular}\end{center}
+
 Historical records below level 20 are provenance, not newly replayed certificates. A separately written numerical solver reproduced the level 12--15 grid values; this is numerical corroboration, not a certificate replay. Lower potentials lift exactly to finer residue levels by repetition: the radial residue reduces to the same coarse residue and the finer lift minimum is at least the coarse minimum. Upper witnesses are level-specific.
 
 XA3 uses a streamed native C++/OpenMP radial-cycle implementation with two reduced working vectors; the recorded level-20 RAM estimate is 6.023 GiB, excluding uncontrolled OS cache residency. Numerical candidate generation is not a premise of the proof. A separate Python/NumPy verifier hashes the manifest payloads, checks their shapes, positivity, coefficient bounds, every integer row and every strict upper lift gap. Signed 64-bit arithmetic is used only after an unbounded-integer overflow check, with a Python-integer fallback. The original arrays use little-endian signed 64-bit integers, not 32-bit integers.
 
 The recorded lower manifest SHA-256 is
 \begin{center}\small\ttfamily 7ca1cdf23dc475b917053d4de8d6e837\\d671f1750e85e461bcd4b6d1f7e8c5e2\end{center}
-The digest pins the manifest, which in turn pins the NPY payload. The source repository contains recorded metadata, both exact checkers, independent receipts, generator source and assembly scripts. The eleven level-20 certificates require 133,272,650,904 bytes (124.12 GiB) of NPY arrays, excluding manifests. They are not included in the lightweight source archive and must be supplied separately for full replay. For an assembled data directory, run \texttt{verify\_milestone.py} and \texttt{replay\_independent.py} with the certificate directory specified; the latter requires new receipts and verifies their contents. The original review and maintainer's corrections are retained in the source distribution. Instructions and pinned dependencies are provided in the README. A permanent data deposit and DOI are pending. The single lower certificate suffices for the counting theorem; the ten upper witnesses are additionally required for grid optimality. The metadata-only audit cannot verify any weight array.
+The digest pins the manifest, which in turn pins the NPY payload. The source repository contains recorded metadata, both exact checkers, independent receipts, generator source and assembly scripts. The eleven level-20 certificates require 133,272,650,904 bytes (124.12 GiB) of NPY arrays, excluding manifests. They are not included in the lightweight source archive and must be supplied separately for full replay. For an assembled data directory, run \texttt{verify\_milestone.py} and \texttt{replay\_independent.py} with the certificate directory specified; the latter requires new receipts and verifies their contents. The original review and maintainer's corrections are retained in the source distribution. Instructions and pinned dependencies are provided in the README. The original payloads are archived at Zenodo, DOI \href{https://doi.org/10.5281/zenodo.25101833}{10.5281/zenodo.25101833}. The single lower certificate suffices for the counting theorem; the ten upper witnesses are additionally required for grid optimality. The metadata-only audit cannot verify any weight array.
+\clearpage
+\section{Projected continuation and hardware scaling}
+A least-squares fit of $\log(1-\beta_k)$ against $k$ on the nine recorded grid maxima (levels 12--20) gives
+\[1-\beta_k\approx \exp(-1.096303-0.068751k).\]
+The extrapolation is illustrative only: it supplies neither a certified bound beyond level 20 nor an asymptotic convergence theorem.
+\begin{center}
+\includegraphics[width=.80\linewidth]{docs/exponent_projection.pdf}
+\end{center}
+\noindent\textbf{Figure 1.} Recorded grid maxima (solid) and heuristic continuation (dashed). The vertical line marks the current implementation limit.
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rlrrrrrr}\toprule
+Level&Status&$\beta$&Full weights&Stream&Jacobi&Lower&Upper\\\midrule
+12&Recorded&0.8531&177,147&0.251&0.253&0.001&0.002\\
+13&Recorded&0.8630&531,441&0.253&0.259&0.004&0.005\\
+14&Recorded&0.8724&1,594,323&0.258&0.278&0.012&0.016\\
+15&Recorded&0.8812&4,782,969&0.274&0.333&0.036&0.048\\
+16&Recorded&0.8892&14,348,907&0.321&0.499&0.107&0.143\\
+17&Recorded&0.8966&43,046,721&0.464&0.998&0.321&0.428\\
+18&Recorded&0.9032&129,140,163&0.891&2.50&0.962&1.28\\
+19&Recorded&0.9094&387,420,489&2.17&6.99&2.89&3.85\\
+20&Recorded&0.9151&1,162,261,467&6.02&20.46&8.66&11.55\\
+21&Projected&0.9211&3,486,784,401&17.57&60.87&25.98&34.64\\
+22&Projected&0.9264&10,460,353,203&52.21&182.10&77.94&103.91\\
+23&Projected&0.9313&31,381,059,609&156.12&545.80&233.81&311.74\\
+24&Projected&0.9358&94,143,178,827&467.86&1,636.90&701.42&935.23\\
+25&Projected&0.9401&282,429,536,481&1,403.09&4,910.20&2,104.26&2,805.69\\
+26&Projected&0.9441&847,288,609,443&4,208.78&14,730.10&6,312.79&8,417.06\\
+\bottomrule\end{tabular}
+\end{center}
+\noindent\textbf{Table 3.} RAM estimates and per-certificate array payloads in GiB. Recorded status refers to the exponent, not measured RAM. For $R=3^{k-1}$ and $L=R/3$, the streaming and Jacobi allocation models are $16L+2^{28}$ and $16R+8L+2^{28}$ bytes, respectively. Lower and upper payloads are $8R$ and $8(R+L)$ bytes, excluding NPY headers. Total sweep storage, cache, checkpoints and verifier needs are additional.
+
+\paragraph{Implementation limit.} The Python driver, native kernel and exact checker enforce level 21 as a hard maximum; level 21 is not certified in this release. Levels 22--26 require audited software changes and fresh verification, including index widths, arithmetic bounds and large-file I/O. The clean-room verifier is scoped to level 20. The driver allows at most 70\% of available RAM. A 1 TiB server might accommodate level 24 streaming allocations, but level 25 exceeds its memory capacity even before safety margins. Runtime and feasibility are not guaranteed by this resource model.
 \section{Scope and subsequent research}
 Krasikov and Lagarias \cite{KL} established the classical eventual exponent $0.84$. This checkpoint establishes a stronger exponent than that benchmark, but does not claim priority. Related 2026 results are publicly reported by Sharpe and Mazur \cite{Sharpe,Mazur90}. Mazur's later positive lower natural density result and Lau's refinement \cite{MazurPD,Lau} are stronger in asymptotic order if accepted. They are not premises of our proof, nor are they independently replayed in this archive.
 In particular a bound $c_a X$ with fixed positive $c_a$ is not the assertion that the predecessor set has density one. Our sublinear power lower bound does not imply positive lower natural density. Neither this certificate nor the proof excludes cycles or unbounded trajectories. The research checkpoint is deliberately separable from any later geometric or density-based work.
-This document is an AI-assisted research manuscript and source release, not a human peer-reviewed publication. The finite witnesses have recorded original and clean-room exact-verification passes on the same machine; the raw payloads must be made available for third-party replay. The mathematical transfer is provided explicitly for scrutiny. The independent review checked the cited references, but this is not a comprehensive literature or priority audit. No Lean formalization of this checkpoint is claimed.
+This document is an AI-assisted research manuscript and source release, not a human peer-reviewed publication. The finite witnesses have recorded original and clean-room exact-verification passes on the same machine; the raw payloads are separately available for third-party replay. The mathematical transfer is provided explicitly for scrutiny. The independent review checked the cited references, but this is not a comprehensive literature or priority audit. No Lean formalization of this checkpoint is claimed.
 \section*{Data and code availability}
-Code and independent review: the GitHub repository \texttt{collatz-cp13-9151}, release \texttt{v0.9151} (repository URL pending owner publication). Original certificate data: permanent archival dataset DOI pending deposit. Both identifiers will be inserted in a dated publication revision. The source archive alone does not contain the original large binary witnesses.
+Code, manuscript and independent review:\par\noindent \url{https://github.com/Terraspace/collatz-cp13-9151}. Original certificate dataset (version 1.0.0, CC BY 4.0): \href{https://doi.org/10.5281/zenodo.25101833}{doi:10.5281/zenodo.25101833}. The source archive alone does not contain the original binary witnesses. The README gives extraction and replay instructions. No separate software licence is asserted here.
 \begin{thebibliography}{9}
 \bibitem{KL} I. Krasikov and J. C. Lagarias, Bounds for the $3x+1$ problem using difference inequalities, Acta Arith. 109 (2003), 237--258. \href{https://doi.org/10.4064/aa109-3-4}{doi:10.4064/aa109-3-4}.
 \bibitem{Sharpe} M. Sharpe, public manuscript and certificate repository, 2026. \url{https://github.com/msharpe248/collatz}.

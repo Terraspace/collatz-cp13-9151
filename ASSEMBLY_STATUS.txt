@@ -1,2 +1,1 @@
-SOURCE RELEASE ONLY (v0.9151): original level-20 binary witnesses are absent.
-The original and independent receipts report exact replay PASS for all eleven certificates on the owner's machine. Packaging validated recorded receipts and small exact tests, not the level-20 arrays. Public third-party replay requires the separate data archive; DOI pending.
+SOURCE RELEASE v0.9151.1: original large arrays available separately at https://doi.org/10.5281/zenodo.25101833. Recorded original and independent PASS receipts are retained; no fresh level-20 replay was performed for this documentation revision.

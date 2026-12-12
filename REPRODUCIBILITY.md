@@ -1,6 +1,6 @@
 # Reproducibility and trust boundary
 
-## Three distinct verification modes
+## Verification modes
 
 | Mode | Command | Meaning |
 |---|---|---|
@@ -26,11 +26,11 @@ If only the lower witness is available, use `--lower-only` in either wrapper. On
 
 - The mathematical paper provides the direct mass/counting argument, the exact residue inequalities and the upper-witness contradiction. Review the proof, not merely a PASS string.
 - The original review (all 25 files including its own 24-entry hash inventory) is preserved byte-for-byte. See `REVIEW_ADDENDUM.md` for scoped corrections.
-- The source release contains no original level-20 arrays; their public archival deposit and DOI remain pending. The maintainer's packaging environment did not perform a fresh level-20 replay. It did verify the recorded receipts and run smaller exact tests.
+- The source release contains no original level-20 arrays; their public archive is https://doi.org/10.5281/zenodo.25101833. The maintainer's packaging environment did not perform a fresh level-20 replay. It did verify the recorded receipts and run smaller exact tests.
 - The independent reviewer used the same physical machine as the original generator but separately wrote its numerical and exact checking implementations. No human peer review or proof-assistant formalization is claimed.
-- The historical generator supports levels 12–21; the native kernel supports 3–21 for tests. No extrapolated higher-level feasibility claim is made. The clean-room witness replay is deliberately scoped to level 20; its original small self-test sets its level override internally.
-- The source and data licenses and author attribution are owner decisions. No external archive URL or DOI is invented.
+- The historical generator supports levels 12–21; the native kernel supports 3–21 for tests. See [scaling model](docs/projection_notes.md) for explicitly hypothetical higher-level estimates; no higher-level feasibility claim is made. The clean-room witness replay is deliberately scoped to level 20; its original small self-test sets its level override internally.
+- The dataset is CC BY 4.0; this revision does not assert a separate software licence.
 
-## Recommended archival layout
+## Archived data layout
 
-Keep source and immutable certificate payloads separate. `assemble_milestone.py --data-only` creates a data directory containing `certificates/<id>/certificate.json`, `c.npy` and (upper only) `d.npy`, plus the pinned index, fresh owner-side verification receipt, data README and SHA256SUMS. Review the archive provider's per-file and total limits before creating upload shards. Use a new release version for subsequent DOI links and preserve the original source tag and byte-level checksums.
+The published deposit uses a metadata ZIP and eleven certificate ZIPs, with paths rooted at the same extracted data directory. See [README section 3](README.md#3-replay-the-original-level-20-certificates) for retrieval and verification instructions. The retained `assemble_milestone.py --data-only` script can reproduce the full local archival layout from the original solver run; the public deposit makes that local run unnecessary for replay.

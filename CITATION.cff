@@ -1,14 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this source release, cite the CP13-XA3 manuscript and preserve the certificate manifest identifiers."
+message: "Cite this source revision and the associated dataset DOI."
 title: "An Exact Certificate for a 0.9151 Lower-Bound Exponent for Collatz Predecessor Sets"
 authors:
-  - name: "Collatz research project (CP13-XA3)"
-version: "0.9151"
-date-released: 2026-12-11
+  - family-names: Hankinson
+    given-names: John
+version: "0.9151.1"
+date-released: 2026-12-12
 type: software
-abstract: "Exact finite residue certificate and direct predecessor-count argument; independently replayed using a separately implemented AI-assisted checker. The original binary certificate data deposit is pending. No claim of universal convergence or priority."
-keywords:
-  - Collatz conjecture
-  - predecessor sets
-  - exact integer certificates
-  - reproducible computational mathematics
+repository-code: "https://github.com/Terraspace/collatz-cp13-9151"
+references:
+  - type: data
+    title: "CP13-XA3: Exact Level-20 Collatz Predecessor Certificates for Exponent 0.9151"
+    authors:
+      - family-names: Hankinson
+        given-names: John
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25101833"
